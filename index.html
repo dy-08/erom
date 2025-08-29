@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>이롬그룹</title>
+        <link rel="stylesheet" href="./src/css/style.css" />
+    </head>
+    <body>
+        <main id="main">
+            <div class="wrap">
+                <header>
+                    <div class="inner nopadding">
+                        <div class="headerLogobox">
+                            <img id="headerLogo" src="./assets/images/logo_g.png" alt="이룸로고" />
+                        </div>
+                        <div>
+                            <ul class="menu">
+                                <li class="submenuBox">
+                                    <a href="#">이롬그룹</a>
+                                    <ul class="submenu">
+                                        <li><a href="#">이롬그룹</a></li>
+                                        <li><a href="#">황성주박사</a></li>
+                                        <li><a href="#">브랜드 아이덴티티</a></li>
+                                        <li><a href="#">Contact US</a></li>
+                                    </ul>
+                                </li>
+                                <li class="submenuBox">
+                                    <a href="#">사업분야</a>
+                                    <ul class="submenu">
+                                        <li><a href="#">BUSINESS</a></li>
+                                        <li><a href="#">GLOBAL</a></li>
+                                        <li><a href="#">BIO&MEDICA</a></li>
+                                        <li><a href="#">HUMAN</a></li>
+                                        <li><a href="#">EDUCATION</a></li>
+                                    </ul>
+                                </li>
+                                <li class="submenuBox">
+                                    <a href="#">이롬</a>
+                                    <ul class="submenu">
+                                        <li><a href="#">두유</a></li>
+                                        <li><a href="#">생식.영양식</a></li>
+                                        <li><a href="#">주스.음료</a></li>
+                                        <li><a href="#">건강 영양</a></li>
+                                    </ul>
+                                </li>
+                                <li class="submenuBox">
+                                    <a href="#">이롬헬스케어</a>
+                                    <ul class="submenu">
+                                        <li><a href="#">생식&면역</a></li>
+                                        <li><a href="#">두유.음료</a></li>
+                                        <li><a href="#">건강기능/지향식품</a></li>
+                                        <li><a href="#">뷰티&리빙</a></li>
+                                        <li><a href="#">의료기기</a></li>
+                                    </ul>
+                                </li>
+                                <li class="submenuBox">
+                                    <a href="#">뉴스&홍보</a>
+                                    <ul class="submenu">
+                                        <li><a href="#">이롬소식</a></li>
+                                        <li><a href="#">미디어센터</a></li>
+                                    </ul>
+                                </li>
+                                <li class="submenuBox">
+                                    <a href="#">이롬人</a>
+                                    <ul class="submenu">
+                                        <li><a href="#">이롬人</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="header__icons">
+                            <a href="#">
+                                <img src="./assets/images/cir_kr.png" alt="언어(한국어) 아이콘" />
+                            </a>
+                            <a href="#" class="iconmenu" onclick="showMenu()">
+                                <span id="span1"></span>
+                                <span id="span2"></span>
+                                <span id="span3"></span>
+                            </a>
+                            <a id="closeBox" href="#" onclick="closeMenu()">
+                                <span id="span4"></span>
+                                <span id="span5"></span>
+                            </a>
+                        </div>
+                    </div>
+                </header>
+                <section id="main-menu">
+                    <div class="inner flexColumn">
+                        <div>
+                            <ul class="mainMenubox">
+                                <li>
+                                    <a href="#">이롬그룹</a>
+                                    <ul>
+                                        <li><a href="#">이롬그룹</a></li>
+                                        <li><a href="#">황성주박사</a></li>
+                                        <li><a href="#">브랜드 아이덴티티</a></li>
+                                        <li><a href="#">Contact US</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#">사업분야</a>
+                                    <ul>
+                                        <li><a href="#">BUSINESS</a></li>
+                                        <li><a href="#">GLOBAL</a></li>
+                                        <li><a href="#">BIO&MEDICAL</a></li>
+                                        <li><a href="#">HUMAN</a></li>
+                                        <li><a href="#">EDUCATION</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#">이롬</a>
+                                    <ul>
+                                        <li><a href="#">두유</a></li>
+                                        <li><a href="#">생식.영양식</a></li>
+                                        <li><a href="#">주스.음료</a></li>
+                                        <li><a href="#">건강.영양</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#">이롬헬스케어</a>
+                                    <ul>
+                                        <li><a href="#">생식&면역</a></li>
+                                        <li><a href="#">두유.음료</a></li>
+                                        <li><a href="#">건강기능/지향식품</a></li>
+                                        <li><a href="#">뷰티&리빙</a></li>
+                                        <li><a href="#">의료기기</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#">뉴스&홍보</a>
+                                    <ul>
+                                        <li><a href="#">이롬소식</a></li>
+                                        <li><a href="#">미디어센터</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#">이롬人</a>
+                                    <ul>
+                                        <li><a href="#">이롬人</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <ul class="mainUserPolicy">
+                                <li><a href="#">개인정보처리방침</a></li>
+                                <li><a href="#">이용약관</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <address class="adress marginBot">
+                                <ul>
+                                    <li>
+                                        ADDRESS: 서울특별시 강남구 역삼로 552 (대치동, KM빌딩) 4층, 5층<span></span>
+                                    </li>
+                                    <li>TEL: 080-345-1111<span></span></li>
+                                    <li>EMAIL: webmaster@erom.co.kr<span></span></li>
+                                </ul>
+                            </address>
+                        </div>
+                    </div>
+                </section>
+                <section id="main-slider">
+                    <div class="slide">
+                        <div class="pageNavigation">
+                            <div>
+                                <span
+                                    ><img src="./assets/images/visual_prev.png" onclick="prev()" alt="이전버튼"
+                                /></span>
+                                <div class="pageBox">
+                                    <span class="currentPage">01</span>
+                                    <span></span>
+                                    <span class="totalPage">05</span>
+                                </div>
+                                <span
+                                    ><img src="./assets/images/visual_next.png" onclick="next()" alt="다음버튼"
+                                /></span>
+                            </div>
+                            <div>
+                                <span class="pageDisplay"></span>
+                            </div>
+                        </div>
+                        <div class="slideWrap">
+                            <!-- 05 -->
+                            <div class="slideItembox">
+                                <div class="slideInner">
+                                    <div class="slideIdx slideTextWhite">05</div>
+                                    <div>
+                                        <div class="slideName">꿈의학교</div>
+                                        <div class="slideTextTop slideTextWhite">
+                                            <span class="slideTextColor">"집을 팔아서 스승을 사라"</span><br />아이들의
+                                            더 큰 미래를 생각합니다.
+                                        </div>
+                                        <div class="slideTextBottom slideTextWhite">
+                                            꿈의학교에서는 우리 아이들이 올바른 세계관과 비전, 실력을 겸비하여<br />언제
+                                            어디서나 마음껏 꿈을 펼치고 성장할 수 있도록 사랑으로 양육하고 있습니다.
+                                        </div>
+                                        <div class="btnDetail--white">자세히 보기</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- 01 -->
+                            <div class="slideItembox">
+                                <div class="slideInner">
+                                    <div class="slideIdx">01</div>
+                                    <div>
+                                        <div class="slideName">이롬</div>
+                                        <div class="slideTextTop">
+                                            먹거리에서 생활습관까지<br /><span class="slideTextColor"
+                                                >건강한 개인과 사회에 기여</span
+                                            >하겠습니다.
+                                        </div>
+                                        <div class="slideTextBottom">
+                                            이롬은 지나칠 수 있는 자연에서 인간에게 유익한 힘을 발견하는 지혜,<br />과학의
+                                            힘으로 자연을 담아 건강에 대한 새로운 해답을 제공해 나가겠습니다.
+                                        </div>
+                                        <div class="btnDetail">자세히 보기</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- 02 -->
+                            <div class="slideItembox">
+                                <div class="slideInner">
+                                    <div class="slideIdx">02</div>
+                                    <div>
+                                        <div class="slideName">이롬헬스케어</div>
+                                        <div class="slideTextTop">
+                                            삶의 가치를 전달할 수 있도록<br /><span class="slideTextColor"
+                                                >건강 라이프 스타일을 연구</span
+                                            >합니다.
+                                        </div>
+                                        <div class="slideTextBottom">
+                                            이롬헬스케어는 고객의 삶 속에 깊이 들어가 먹을거리를 시작으로<br />생활전반의
+                                            라이프 스타일을 제공하여, 행복하고 건강한 삶을 선물하고 있습니다.
+                                        </div>
+                                        <div class="btnDetail">자세히 보기</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- 03 -->
+                            <div class="slideItembox">
+                                <div class="slideInner">
+                                    <div class="slideIdx slideTextWhite">03</div>
+                                    <div>
+                                        <div class="slideName">사랑의병원</div>
+                                        <div class="slideTextTop slideTextWhite">
+                                            <span class="slideTextColor">면역과 의학적 암 예방</span
+                                            >까지<br />협진시스템을 운영하고 있습니다.
+                                        </div>
+                                        <div class="slideTextBottom slideTextWhite">
+                                            사랑의병원은 전문 의료진과 첨단 의료장비를 기반으로 협진 시스템을 운영,<br />생활전반의
+                                            질병예방과 재발방지 등 진단항목 중심의 건강검진프로그램 운영하고 있습니다.
+                                        </div>
+                                        <div class="btnDetail--white">자세히 보기</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- 04 -->
+                            <div class="slideItembox">
+                                <div class="slideInner">
+                                    <div class="slideIdx slideTextWhite">04</div>
+                                    <div>
+                                        <div class="slideName">국제사랑의봉사단</div>
+                                        <div class="slideTextTop slideTextWhite">
+                                            <span class="slideTextColor">'세계는 나의 교실','최후의 혁명은 사랑'</span
+                                            ><br />고통받는 이웃들을 섬기고 있습니다.
+                                        </div>
+                                        <div class="slideTextBottom slideTextWhite">
+                                            국제사랑의봉사단은 전 세계의 고통받는 이웃들을 사랑으로 섬기고<br />전인적
+                                            필요를 채워 주고자 전 세계 40여개국에서 활동하고 있습니다.
+                                        </div>
+                                        <div class="btnDetail--white">자세히 보기</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- 05 -->
+                            <div class="slideItembox">
+                                <div class="slideInner">
+                                    <div class="slideIdx slideTextWhite">05</div>
+                                    <div>
+                                        <div class="slideName">꿈의학교</div>
+                                        <div class="slideTextTop slideTextWhite">
+                                            <span class="slideTextColor">"집을 팔아서 스승을 사라"</span><br />아이들의
+                                            더 큰 미래를 생각합니다.
+                                        </div>
+                                        <div class="slideTextBottom slideTextWhite">
+                                            꿈의학교에서는 우리 아이들이 올바른 세계관과 비전, 실력을 겸비하여<br />언제
+                                            어디서나 마음껏 꿈을 펼치고 성장할 수 있도록 사랑으로 양육하고 있습니다.
+                                        </div>
+                                        <div class="btnDetail--white">자세히 보기</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- 01 -->
+                            <div class="slideItembox">
+                                <div class="slideInner">
+                                    <div class="slideIdx">01</div>
+                                    <div>
+                                        <div class="slideName">이롬</div>
+                                        <div class="slideTextTop">
+                                            먹거리에서 생활습관까지<br /><span class="slideTextColor"
+                                                >건강한 개인과 사회에 기여</span
+                                            >하겠습니다.
+                                        </div>
+                                        <div class="slideTextBottom">
+                                            이롬은 지나칠 수 있는 자연에서 인간에게 유익한 힘을 발견하는 지혜,<br />과학의
+                                            힘으로 자연을 담아 건강에 대한 새로운 해답을 제공해 나가겠습니다.
+                                        </div>
+                                        <div class="btnDetail">자세히 보기</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="company-identity">
+                    <div class="ciWrap">
+                        <div class="inner">
+                            <div class="ci">
+                                <div id="ciTextbox">
+                                    <div class="ciName">
+                                        <span class="cir"></span>위대함을 향한 이롬의 끊임없는 도전과 혁신
+                                    </div>
+                                    <div class="ciText">
+                                        끊임없는 도전과 혁신으로 최적화된 제품을 개발, 유통하여<br />
+                                        <span class="ciTextBold"
+                                            >건강한 개인과 건강한 사회에 기여하는 라이프케어 컴퍼니</span
+                                        >
+                                    </div>
+                                </div>
+                                <div class="ciList">
+                                    <div class="ciListItems">
+                                        <div class="ciListItem ciListItem01"></div>
+                                        <div>BUSINESS</div>
+                                        <div class="detail">자세히 보기<span class="detailIcon"></span></div>
+                                    </div>
+                                    <div class="ciListItems">
+                                        <div class="ciListItem ciListItem02"></div>
+                                        <div>GLOBAL</div>
+                                        <div class="detail">자세히 보기<span class="detailIcon"></span></div>
+                                    </div>
+                                    <div class="ciListItems">
+                                        <div class="ciListItem ciListItem03"></div>
+                                        <div>BIO&MEDICAL</div>
+                                        <div class="detail">자세히 보기<span class="detailIcon"></span></div>
+                                    </div>
+                                    <div class="ciListItems">
+                                        <div class="ciListItem ciListItem04"></div>
+                                        <div>HUMAN</div>
+                                        <div class="detail">자세히 보기<span class="detailIcon"></span></div>
+                                    </div>
+                                    <div class="ciListItems">
+                                        <div class="ciListItem ciListItem05"></div>
+                                        <div>EDUCATION</div>
+                                        <div class="detail">자세히 보기<span class="detailIcon"></span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="product">
+                    <div class="inner">
+                        <div class="eromProduct">
+                            <div class="productItems">
+                                <div class="item">
+                                    <div class="brandSpell">
+                                        e<span class="sp"></span>r<span class="sp"></span>o<span class="sp"></span>m
+                                    </div>
+                                    <div class="brandKorean">이롬</div>
+                                    <div class="brandMessage">
+                                        건강한 개인과 건강한 사회에 기여하는<br />
+                                        토탈 라이프케어 컴퍼니
+                                    </div>
+                                    <div class="productDetail">자세히 보기<span class="productDetailIcon"></span></div>
+                                </div>
+                                <div class="item newmeal">
+                                    <img
+                                        src="./assets/images/section02_prd01.png"
+                                        alt="황성주박사의 1일1생식 뉴밀 제품사진"
+                                    />
+                                </div>
+                            </div>
+                            <div class="productItems">
+                                <div class="item">
+                                    <img src="./assets/images/section02_prd02.png" alt="이뮨푸드엑스 제품사진" />
+                                </div>
+                                <div class="item">
+                                    <div class="brandSpell">
+                                        e<span class="sp"></span>r<span class="sp"></span>o<span class="sp"></span
+                                        >m<span class="sp"></span>H<span class="sp"></span>e<span class="sp"></span
+                                        >a<span class="sp"></span>l<span class="sp"></span>t<span class="sp"></span
+                                        >h<span class="sp"></span>c<span class="sp"></span>a<span class="sp"></span
+                                        >r<span class="sp"></span>e
+                                    </div>
+                                    <div class="brandKorean">이롬헬스케어</div>
+                                    <div class="brandMessage">
+                                        건강한 라이프스타일,<br />
+                                        이롬헬스케어가 함께합니다
+                                    </div>
+                                    <div class="productDetail">자세히 보기<span class="productDetailIcon"></span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="main-news">
+                    <div class="newsWrap">
+                        <div class="inner">
+                            <div class="news">
+                                <div class="newsIntro">
+                                    <div class="newsErom">
+                                        <span class="newsCir"></span>life care company,<br />erom group
+                                    </div>
+                                    <div class="newsName">NEWS</div>
+                                    <div class="newsDetail">VIEW MORE<span class="newsDetailIcon"></span></div>
+                                </div>
+                                <div class="newsContents">
+                                    <div class="contents">
+                                        <div class="contentTitle">
+                                            ㈜이롬, ‘미네랄워터 리프레쉬’ 2025 미스코리아 공식 후원
+                                        </div>
+                                        <div class="contentDate">25.08.11</div>
+                                    </div>
+                                    <div class="contents">
+                                        <div class="contentTitle">
+                                            의왕시 첫 종합병원, 응급의료센터 포함한 스마트병원으로 조성
+                                        </div>
+                                        <div class="contentDate">25.06.13</div>
+                                    </div>
+                                    <div class="contents">
+                                        <div class="contentTitle">
+                                            ㈜이롬, ‘미네랄워터 리프레쉬’로 2년 연속 OBS전국 배드민턴대회 공식 협찬
+                                        </div>
+                                        <div class="contentDate">25.06.13</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="erom-company">
+                    <div class="inner">
+                        <div class="eromCompany">
+                            <div class="companyKorean">
+                                <span class="eromCir"></span>
+                                이롬그룹은 과학의 힘으로 자연을 담아<br />
+                                건강에 대한 새로운 해답을 제공해 나가겠습니다
+                            </div>
+                            <div class="companyEnglish">erom Company About</div>
+                            <div class="companyItems">
+                                <div class="companyItem">
+                                    <p>erom About</p>
+                                    <p>이롬그룹<br />소개</p>
+                                    <div>클릭</div>
+                                </div>
+                                <div class="companyItem">
+                                    <p>Hwang, Seong Ju</p>
+                                    <p>황성주<br />박사</p>
+                                    <div>클릭</div>
+                                </div>
+                                <div class="companyItem">
+                                    <p>Brand Identity</p>
+                                    <p>브랜드<br />아이덴티티</p>
+                                    <div>클릭</div>
+                                </div>
+                                <div class="companyItem">
+                                    <p>Contact US</p>
+                                    <p>Contact<br />US</p>
+                                    <div>클릭</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <footer>
+                    <div class="footerWrap">
+                        <div class="inner">
+                            <div class="footerBox">
+                                <div class="footerBoxTop">
+                                    <div>
+                                        <ul class="userPolicy">
+                                            <li><a href="#">개인정보처리방침</a></li>
+                                            <li><a href="#">이용약관</a></li>
+                                        </ul>
+                                    </div>
+                                    <ul class="familySite">
+                                        <li>
+                                            <a href="javscript:void();">Family Site</a>
+                                            <ul class="familySiteBox">
+                                                <li><a href="#">이롬</a></li>
+                                                <li><a href="#">이롬헬스케어</a></li>
+                                                <li><a href="#">이롬글로벌</a></li>
+                                                <li><a href="#">사랑의병원</a></li>
+                                                <li><a href="#">휴젠바이오</a></li>
+                                                <li><a href="#">생명과학연구원</a></li>
+                                                <li><a href="#">EQG센타</a></li>
+                                                <li><a href="#">해밀리</a></li>
+                                                <li><a href="#">국제사랑봉사단</a></li>
+                                                <li><a href="#">바이블타임</a></li>
+                                                <li><a href="#">황성주TV</a></li>
+                                                <li><a href="#">꿈의 발전소</a></li>
+                                                <li><a href="#">꿈의학교</a></li>
+                                                <li><a href="#">책N꿈 월드리더스쿨</a></li>
+                                                <li><a href="#">책N꿈 어린이집</a></li>
+                                                <li><a href="#">쿠미대학교</a></li>
+                                                <li><a href="#">국제꿈의학교</a></li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <span class="footerLine"></span>
+                                <address class="adress">
+                                    <ul>
+                                        <li>
+                                            ADDRESS: 서울특별시 강남구 역삼로 552 (대치동, KM빌딩) 4층, 5층<span></span>
+                                        </li>
+                                        <li>TEL: 080-345-1111<span></span></li>
+                                        <li>EMAIL: webmaster@erom.co.kr<span></span></li>
+                                    </ul>
+                                    <div>copyright (c) erom GROUP all rights reserved.</div>
+                                </address>
+                            </div>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+            <div id="top"><a href="#main">TOP</a></div>
+        </main>
+        <script src="./src/js/slide.js"></script>
+        <script src="./src/js/scroll.js"></script>
+        <script src="./src/js/menu.js"></script>
+    </body>
+</html>
